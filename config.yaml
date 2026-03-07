@@ -1,0 +1,8 @@
+yggdrasil:
+  peer: "tls://yggpeer.tilde.green:59454"
+
+yggmail:
+  imap_port: 1143
+  smtp_port: 1025
+  database: "./yggfiesta.db"
+  password: "watermelon"
